@@ -1,0 +1,5 @@
+OpenDAMS is a collaborative project to help people keep track of digital assets.  I intend for this project to be an open source solution to Sharing of Digital Assets while also attributing ownership and fair use to standards to those assets.  In the digital future, assets take a lot of resources to develop and build, and it's just as easy to take those assets and simply steal them for use in projects where the owner has no ability to know, be compensated, or even acknowledged for those assets.  It's nice to share, but when you share, give credit to the person(s) who helped you.  
+
+The first step of this project is making a digital catalog of your assets, and attributing them (either to yourself or others), and eventually sharing this catalog on a index_tor server that can determine if files are similar (duplicate) or if they are unique, and create a block_chain reference to that file based upon create date.  
+
+Creating the user interface will be the first application this will make a digital XML Catalog of your assets, and allow you to organize all your files while adding metadata that will help you find those files in the future and allow for easy sharing.
